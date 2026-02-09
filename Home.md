@@ -1,6 +1,6 @@
-# Welcome to the repo20260209 wiki!
+# Welcome to the repo20260209 wiki! :octocat: 
 
-ここはトップページです。
+ここはトップページです。 👍 
 
 本プロジェクトについて詳細な情報はこちらに記載されます。
 
